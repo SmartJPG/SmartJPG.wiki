@@ -1,4 +1,4 @@
-**# SmartJPG - Free Image & PDF Converter**
+**#SmartJPG - Free Image & PDF Converter**
 
 **## Overview**
 
